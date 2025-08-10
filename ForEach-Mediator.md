@@ -1,7 +1,7 @@
 ## Issue Foreach mediator cannot run sequentially
 Foreach mediator will **not run sequentially with HTTP connector**
 
-##**Solution**: Use the HTTP Endpoint instead
+## Solution: Use the HTTP Endpoint instead
 
 ```xml
 <payloadFactory media-type="json" template-type="default">
