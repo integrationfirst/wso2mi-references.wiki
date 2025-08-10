@@ -1,6 +1,8 @@
-## Foreach mediator cannot run sequentially
+## Issue Foreach mediator cannot run sequentially
 Foreach mediator will **not run sequentially with HTTP connector**
-**Solution**: Use the HTTP Endpoint instead
+
+##**Solution**: Use the HTTP Endpoint instead
+
 ```xml
 <payloadFactory media-type="json" template-type="default">
 	<format>{"query":{"bool":{"must":[{"match":{"managementData.status.keyword":"EMAIL_IMPORT_DONE"}},{"match":{"traceId":"${vars.filename}"}}]}}}</format>
