@@ -27,6 +27,7 @@ class = "org.wso2.micro.integrator.security.user.core.jdbc.JDBCUserStoreManager"
 type = "database"
 ```
 Note: keep the data source id = **WSO2CarbonDB**
+
 4. Copy the driver jar `postgresql-42.7.5.jar` to `{MI_HOME}/lib`
 5. Restart the wos2mi server to generate the data
 # Add user
