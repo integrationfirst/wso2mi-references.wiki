@@ -97,11 +97,15 @@ curl --location 'https://localhost:9164/management/users' \
     </rampart:RampartConfig>
     <sec:CarbonSecConfig xmlns:sec="http://www.wso2.org/products/carbon/security">
         <sec:Authorization>
-            <sec:property name="org.wso2.carbon.security.allowedroles">p2p.admin</sec:property>
+            <sec:property name="org.wso2.carbon.security.allowedroles">proj.admin</sec:property>
         </sec:Authorization>
     </sec:CarbonSecConfig>
 </wsp:Policy>
 ```
+Policy summary:
+- Only accept HTTPS
+- Only allow user with role `proj.admin`
+
 2. Configure in the Data Service
 Modify the Data Service source to add the policy as below
 ```xml
