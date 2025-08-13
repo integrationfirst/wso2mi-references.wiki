@@ -14,7 +14,7 @@ Modify `deployment.toml` to add following configuration
 ```
 [[datasource]]
 id = "WSO2CarbonDB"
-url= "jdbc:postgresql://postgres:5432/wso2?search_path=p2p"
+url= "jdbc:postgresql://postgres:5432/wso2?search_path=pro"
 username="postgres"
 password="postgres"
 driver="org.postgresql.Driver"
@@ -27,7 +27,8 @@ class = "org.wso2.micro.integrator.security.user.core.jdbc.JDBCUserStoreManager"
 type = "database"
 ```
 Note: keep the data source id = **WSO2CarbonDB**
-
+4. Copy the driver jar `postgresql-42.7.5.jar` to `{MI_HOME}/lib`
+5. Restart the wos2mi server to generate the data
 # Add user
 # Create the security policy
 # Enable security for Data Service
